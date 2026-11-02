@@ -5,16 +5,11 @@ Codex agent loop while `codex exec-server` in an ephemeral Render Sandbox runs
 its commands and file edits. Files the agent writes to `/workspace/output` are
 copied back to your machine.
 
-> Render Sandboxes is in early access. The OpenAI Agents API is in beta, and
+> Render Sandboxes is in public beta. The OpenAI Agents API is in beta, and
 > `codex exec-server` is experimental.
 
 Follow the tutorial:
-[Run the OpenAI Agents API on Render Sandboxes](https://render.com/docs/sandboxes-openai-agents-api).
-
-[`docs/providers/render.md`](docs/providers/render.md) is the source for the
-Render page in OpenAI's
-[self-hosted sandbox providers](https://developers.openai.com/api/docs/guides/agents-api/environments/self-hosted)
-docs.
+[OpenAI Agents API with Render Sandboxes](https://render.com/docs/sandboxes-openai-agents-api).
 
 ## Quickstart
 
